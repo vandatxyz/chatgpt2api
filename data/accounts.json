@@ -1,0 +1,55 @@
+[
+  {
+    "created_at": "2026-06-15 08:29:10",
+    "access_token": "eyJhbGciOiJSUzI1NiIsImtpZCI6IldjNzdXREtWTkN2N1ZYSGxqZUhzZjZZUjFhM3I3MmxYMnhJdG9zaVF4NHciLCJ0eXAiOiJKV1QifQ.eyJhdWQiOlsiaHR0cHM6Ly9hcGkub3BlbmFpLmNvbS92MSJdLCJjbGllbnRfaWQiOiJhcHBfMlNLeDY3RWRwb04wRzZqNjRyRnZpZ1hEIiwiaHR0cHM6Ly9hcGkub3BlbmFpLmNvbS9hdXRoIjp7ImNoYXRncHRfY29tcHV0ZV9yZXNpZGVuY3kiOiJub19jb25zdHJhaW50IiwiY2hhdGdwdF9kYXRhX3Jlc2lkZW5jeSI6Im5vX2NvbnN0cmFpbnQiLCJ1c2VyX2lkIjoidXNlci1BekZieEJ3M0thUmdWQWNZd1JRQ21kM3UifSwiaHR0cHM6Ly9hcGkub3BlbmFpLmNvbS9wcm9maWxlIjp7ImVtYWlsIjoiZGFiLnR1cm5fOXVAaWNsb3VkLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlfSwiaXNzIjoiaHR0cHM6Ly9hdXRoLm9wZW5haS5jb20iLCJwd2RfYXV0aF90aW1lIjoxNzgxNTExODE1MTA3LCJzY3AiOlsib3BlbmlkIiwicHJvZmlsZSIsImVtYWlsIiwib2ZmbGluZV9hY2Nlc3MiXSwic2Vzc2lvbl9pZCI6ImF1dGhzZXNzX2tJTDhlZWFvWUlSRXliMGNPSE5ib2ptRyIsInNsIjp0cnVlLCJzdWIiOiJhdXRoMHw0blBtcW1CQmtlZjRnWkoxVWYyblRGWXciLCJpYXQiOjE3ODM4NTQ3MDAsImV4cCI6MTc4NDcxODcwMCwianRpIjoiZjkzZGM5Y2Q0NzRjNDk0ZGFlODczNmJkN2NjMjZhZDEiLCJuYmYiOjE3ODM4NTQ3MDB9.uC1pNgj6wMIJTstR9fyCcgOkkYFAdr4yOLX3ijYEp4_faJt7k9yklBwgygWNOKKpAHHuw5gs-kq2WycAscE9EJZeCGoghIXH9errwz-UHY0JD_CchDSUyAoApAE1eU1NYtX9_1hHEz_nasXlcIQTMP9N-htFHfoIRN2llPKac-Xp7M57DKtUVKvJMRF31YLNYMqdv6Jf5Y6TIHLkHPgXlKqrhMfKyQwTSMTzZWiiYD17w0fyQylcTiVxpI0-zkd8g9AmNJask95Qs4G4vWIzO97jSRjChP106R6wSTElTtZ0jG4fF_C-jzx5KxHDBi2dvI8pCaA__vRl6FyWzhQJ3g",
+    "refresh_token": "rt.1.AAC2SocfY07H-jLYLLIyAY3gAX2UBTGmP3mhIVM-56ixl9cW-0_eCSIgA7dCHNaBvLh1zOfb6P6ziq166V4egXiWMCspEaaisQw6PVcMArNJ3myOOXd-NCTHKQABhpKRlYOhqCg5lZAGhr2oc5mMUdwKK90UKBr-sh1jth0wLMmZaghdaFYyUVojJsODTDXxXyjBnaB3hdy_NA",
+    "id_token": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImFlNjc5NWRjLTRiYWUtNDE4YS04NjVkLTA4YTY0MzllZWRhNiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsiYXBwXzJTS3g2N0VkcG9OMEc2ajY0ckZ2aWdYRCJdLCJhdXRoX3Byb3ZpZGVyIjoicGFzc3dvcmQiLCJhdXRoX3RpbWUiOjE3ODE1MTIxNDEsImVtYWlsIjoiZGFiLnR1cm5fOXVAaWNsb3VkLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJodHRwczovL2FwaS5vcGVuYWkuY29tL2F1dGgiOnsidXNlcl9pZCI6InVzZXItQXpGYnhCdzNLYVJnVkFjWXdSUUNtZDN1In0sImlzcyI6Imh0dHBzOi8vYXV0aC5vcGVuYWkuY29tIiwibmFtZSI6IkhcdTFlYTNpIFRcdTFlYTEiLCJyYXQiOjE3ODE1MTIxMzgsInNpZCI6IjI5ZjUyZGQ3LTgwMjgtNDZmYS04NjY0LTU3NTVlMTNjNDYyYiIsInN1YiI6ImF1dGgwfDRuUG1xbUJCa2VmNGdaSjFVZjJuVEZZdyIsImlhdCI6MTc4Mzg1NDcwMCwiZXhwIjoxNzg1MDY0MzAwLCJqdGkiOiJhNzFlZGVmM2Y2MTc0OWMwOWQ3OThmNjdlZGRkOTU0ZiIsImF0X2hhc2giOiJaNkhITGJTZjFfSzhQUjFuTnFMMS13In0.dt0Wra6UeNiZKZ8h3EZ_FklaULHTbKuT7QBlzAytCQI4fjUHdJ68AvlA74ctRleG4jW-HNhYQiRVcryvGYpe5sdinnUw29G0RjQJknCUjKSDiITFYXoneZoxuO9IMQF6ErZ8x8UgQwa90u2kK1NxQCW1XgPROEQC4rGhWqRChfphjP0zggJxv1umZNmm0HExpukKbk3ccw4JMt0-olVw-zTh20biQJdPj6-LVXXjcCw3BxDoZesQIRU3-2vIG80WeoLybg7hTSNW8_QqqIQg0l1HeOhRP0IEptM7SOs4nxXcDbe0ucyq9baP8CF50Co1Dv_omlSj7-9CM1WnaRltCGBOv52Kotwg9DKERiarrCRyV3uJA72p0C7T9ijODmTxgW-KA-Smt8Tz3wEx_7HRH1ZZh65c6H5vxhy_EPy7vMdwPMWbb7WvdAN9sJQ6DShgNiHnurg_bn2kagLM_-OmwJvOJ4DBEN2VCMWuxO-2Vv1Nyioeclq6moNEC8OogByWIqG9W_wUBOmDrniU0Y8BlUwRir97FVI8czmGO9sxKcUVR6GnaFiZPOB3aX3kR2ip-hbR7AY0Mo9GCyQCegDWdAxovdqwK4lvlupNDcIclAYB1beUD5I0h0xL2ihXZMr4v3QNR36-qhxEgEF0TuehobyD-TYkYX6_PkSN793D1_c",
+    "source_type": "oauth_login",
+    "type": "plus",
+    "status": "正常",
+    "quota": 120,
+    "image_quota_unknown": false,
+    "email": "dab.turn_9u@icloud.com",
+    "user_id": "user-AzFbxBw3KaRgVAcYwRQCmd3u",
+    "proxy": "",
+    "limits_progress": [
+      {
+        "feature_name": "deep_research",
+        "remaining": 18,
+        "reset_after": "2026-07-11T05:19:38.471700+00:00"
+      },
+      {
+        "feature_name": "odyssey",
+        "remaining": 40,
+        "reset_after": "2026-08-05T07:51:07.471713+00:00"
+      },
+      {
+        "feature_name": "file_upload",
+        "remaining": 80,
+        "reset_after": "2026-07-06T10:51:07.471719+00:00"
+      },
+      {
+        "feature_name": "paste_text_to_file",
+        "remaining": 80,
+        "reset_after": "2026-07-06T10:51:07.471723+00:00"
+      },
+      {
+        "feature_name": "image_gen",
+        "remaining": 120,
+        "reset_after": "2026-07-07T07:51:07.471727+00:00"
+      }
+    ],
+    "default_model_slug": "gpt-5-5-thinking",
+    "restore_at": "2026-07-07T07:51:07.471727+00:00",
+    "success": 26,
+    "fail": 2,
+    "invalid_count": 0,
+    "last_used_at": "2026-06-29 07:24:33",
+    "last_invalid_at": null,
+    "last_refresh_error": null,
+    "last_refresh_error_at": null,
+    "last_token_refresh_at": "2026-07-12T11:11:40.602401+00:00",
+    "last_token_refresh_error": null,
+    "last_token_refresh_error_at": null
+  }
+]
